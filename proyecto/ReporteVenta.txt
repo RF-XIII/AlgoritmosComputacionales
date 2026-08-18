@@ -1,0 +1,16 @@
+
+|                            Reporte Ventas                                |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs vendidas+total+
+|1232|Instrumento|Electronicos|Teclado |2699.99   |5000.00    |    2 pz|$10000.00|
+
+|                            Reporte Ventas                                |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs vendidas+total+
+|1109|Instrumento|Viento      |Saxofon |4999.99   |6999.99    |    2 pz|$13999.98|
+
+|                            Reporte Ventas                                |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs vendidas+total+
+|1109|Instrumento|Viento      |Saxofon |4999.99   |6999.99    |    1 pz|$6999.99|
+|1110|Instrumento|Viento      |Melodica|1199.99   |2199.99    |    3 pz|$6599.97|

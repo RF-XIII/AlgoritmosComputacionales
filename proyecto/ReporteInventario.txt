@@ -1,0 +1,59 @@
+
++--------------------------------------------------------------------------+
+|                                   Reporte                                |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +Existencias+
+|1000 |Instrumento|Cuerda      |Guitarra|349.99    |499.99     |10 |
+|1001 |Instrumento|Cuerda      |Bajo    |1399.99   |1799.99    |9  |
+|1002 |Instrumento|Cuerda      |Violin  |2999.99   |4499.00    |10 |
+|1003 |Instrumento|Cuerda      |Bajo sex|3499.99   |4999.99    |9  |
+|1004 |Instrumento|Cuerda      |Ukulele |2999.99   |4599.99    |8  |
+|1005 |Instrumento|Cuerda      |Viola   |11999.99  |1599.99    |13 |
+|1006 |Instrumento|Cuerda      |Piano de|69999.99  |89499.99   |3  |
+|1007 |Instrumento|Cuerda      |Arpa    |12999.99  |11999.99   |12 |
+|1008 |Instrumento|Cuerda      |Piano de|2000999.99|1899000.99 |4  |
+|1109 |Instrumento|Viento      |Saxofon |4999.99   |6999.99    |10 |
+|1110 |Instrumento|Viento      |Melodica|1199.99   |2199.99    |22 |
+|1111 |Instrumento|Viento      |Acordeon|3599.99   |4999.99    |22 |
+|1112 |Instrumento|Viento      |Flauta d|799.99    |999.99     |50 |
+|1113 |Instrumento|Viento      |Trompeta|5999.99   |7999.99    |26 |
+|1114 |Instrumento|Viento      |Clarinet|4499.99   |5999.99    |5  |
+|1115 |Instrumento|Viento      |Ocarina |2399.99   |2999.99    |11 |
+|1116 |Instrumento|Viento      |Corneta |4999.99   |7199.99    |10 |
+|1117 |Instrumento|Viento      |Kazoo   |349.40    |629.00     |30 |
+|1118 |Instrumento|Viento      |Tuba    |-1202590843.00|15999.99   |5  |
+|1119 |Instrumento|Viento      |Gaita ca|4999.99   |6599.99    |10 |
+|1220 |Instrumento|Percusion   |Xilofono|2999.99   |3499.99    |5  |
+|1221 |Instrumento|Percusion   |Marimba |5599.99   |6999.99    |5  |
+|1222 |Instrumento|Percusion   |Maracas |299.99    |499.99     |25 |
+|1223 |Instrumento|Percusion   |Bateria |24999.99  |29999.99   |4  |
+|1224 |Instrumento|Percusion   |Tarola  |2199.99   |2599.99    |10 |
+|1225 |Instrumento|Percusion   |Toms    |2199.99   |2599.99    |10 |
+|1226 |Instrumento|Percusion   |Platillo|1799.99   |2399.99    |10 |
+|1227 |Instrumento|Percusion   |Bombo   |2999.99   |3999.99    |10 |
+|1228 |Instrumento|Percusion   |Triangul|299.99    |699.99     |11 |
+|1229 |Instrumento|Percusion   |Cencerro|999.99    |1199.99    |20 |
+|1230 |Instrumento|Percusion   |Guiro   |3599.99   |5199.99    |5  |
+|1231 |Instrumento|Percusion   |Bongo   |7699.99   |9999.99    |5  |
+|1232 |Instrumento|Electronicos|Teclado |2699.99   |5000.00    |3  |
+|1233 |Instrumento|Electronicos|Piano di|17999.99  |24999.99   |5  |
+|1334 |Instrumento|Electronicos|Teclado |8599.99   |9999.99    |7  |
+|1335 |Instrumento|Electronicos|Guitarra|19999.99  |26999.99   |9  |
+|1336 |Instrumento|Electronicos|Triangul|2299.99   |2999.99    |35 |
+|2000 |Accesorios |Cuerdas     |Rosin   |699.99    |799.99     |50 |
+|2001 |Accesorios |Cuerdas     |Arco Vio|999.99    |1499.99    |15 |
+|2002 |Accesorios |Cuerdas     |Plumilla|19.99     |59.99      |100|
+|2003 |Accesorios |Cuerdas     |Cuerdas |399.99    |599.99     |100|
+|2004 |Accesorios |Cuerdas     |Estuche |899.99    |1499.99    |20 |
+|2105 |Accesorios |Viento      |Boquilla|299.99    |399.99     |15 |
+|2206 |Accesorios |Percusion   |Baquetas|99.99     |199.99     |10 |
+|2307 |Accesorios |Electronicos|Pedal so|1199.99   |1399.99    |10 |
+|2308 |Accesorios |Electronicos|Pedal su|1199.99   |1399.99    |10 |
+|2309 |Accesorios |Electronicos|Cable mi|99.99     |299.99     |33 |
+|2310 |Accesorios |Electronicos|Amplific|2299.99   |3999.99    |4  |
+|2311 |Accesorios |Electronicos|Microfon|4499.99   |5999.99    |33 |
+|2312 |Accesorios |Electronicos|Pedales |2299.99   |3399.99    |20 |
++-----+-----------+------------+--------+----------+-----------+----------+
++                                                 total de existencias:878|
+|                            fin reporte                                  |
++-------------------------------------------------------------------------+

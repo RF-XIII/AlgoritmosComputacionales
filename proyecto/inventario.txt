@@ -1,0 +1,50 @@
+1000,Instrumento,Cuerda,Guitarra acustica,349.990000,499.990000,10
+1001,Instrumento,Cuerda,Bajo,1199.990000,1799.990000,7
+1002,Instrumento,Cuerda,Violin,2999.990000,4499.000000,10
+1003,Instrumento,Cuerda,Bajo sexto,3499.990000,4999.990000,9
+1004,Instrumento,Cuerda,Ukulele,2999.990000,4599.990000,8
+1005,Instrumento,Cuerda,Viola,11999.990000,15999.990000,13
+1006,Instrumento,Cuerda,Piano de pared,69999.990000,89499.990000,13
+1007,Instrumento,Cuerda,Arpa,9999.990000,11999.990000,12
+1008,Instrumento,Cuerda,Piano media cola,1030500.000000,1899000.990000,11
+1109,Instrumento,Viento,Saxofon Lisa,4999.990000,6999.990000,7
+1110,Instrumento,Viento,Melodica,1199.990000,2199.990000,19
+1111,Instrumento,Viento,Acordeon,3599.990000,4999.990000,22
+1112,Instrumento,Viento,Flauta dulce,799.990000,999.990000,50
+1113,Instrumento,Viento,Trompeta,5999.990000,7999.990000,26
+1114,Instrumento,Viento,Clarinete,4499.990000,5999.990000,5
+1115,Instrumento,Viento,Ocarina,2399.990000,2999.990000,11
+1116,Instrumento,Viento,Corneta,4999.990000,7199.990000,10
+1117,Instrumento,Viento,Kazoo,349.400000,629.000000,30
+1118,Instrumento,Viento,Tuba,11999.990000,15999.990000,3
+1119,Instrumento,Viento,Gaita cabreiresa,4999.990000,6599.990000,10
+1220,Instrumento,Percusion,Xilofono,2999.990000,3499.990000,10
+1221,Instrumento,Percusion,Marimba,5599.990000,6999.990000,5
+1222,Instrumento,Percusion,Maracas,299.990000,499.990000,25
+1223,Instrumento,Percusion,Bateria,24999.990000,29999.990000,4
+1224,Instrumento,Percusion,Tarola,2199.990000,2599.990000,10
+1225,Instrumento,Percusion,Toms,2199.990000,2599.990000,10
+1226,Instrumento,Percusion,Platillos,1799.990000,2399.990000,10
+1227,Instrumento,Percusion,Bombo,2999.990000,3999.990000,10
+1228,Instrumento,Percusion,Triangulo,299.990000,699.990000,11
+1229,Instrumento,Percusion,Cencerro,999.990000,1199.990000,20
+1230,Instrumento,Percusion,Guiro,3599.990000,5199.990000,5
+1231,Instrumento,Percusion,Bongos,7699.990000,9999.990000,5
+1232,Instrumento,Electronicos,Teclado casio,2599.990000,3999.990000,10
+1233,Instrumento,Electronicos,Piano digital 88 teclas,17999.990000,24999.990000,5
+1334,Instrumento,Electronicos,Teclado Yamaha,8599.990000,9999.990000,7
+1335,Instrumento,Electronicos,Guitarra electrica,19999.990000,26999.990000,9
+1336,Instrumento,Electronicos,Triangulo electrico,2299.990000,2999.990000,35
+2000,Accesorios,Cuerdas,Rosin,699.990000,799.990000,50
+2001,Accesorios,Cuerdas,Arco Violin,999.990000,1499.990000,15
+2002,Accesorios,Cuerdas,Plumilla,19.990000,59.990000,100
+2003,Accesorios,Cuerdas,Cuerdas,399.990000,599.990000,100
+2004,Accesorios,Cuerdas,Estuche de guitarra,899.990000,1499.990000,20
+2105,Accesorios,Viento,Boquillas,299.990000,399.990000,15
+2206,Accesorios,Percusion,Baquetas,99.990000,199.990000,10
+2307,Accesorios,Electronicos,Pedal sordina,1199.990000,1399.990000,10
+2308,Accesorios,Electronicos,Pedal sustain,1199.990000,1399.990000,10
+2309,Accesorios,Electronicos,Cable midi,99.990000,299.990000,33
+2310,Accesorios,Electronicos,Amplificador,2299.990000,3999.990000,4
+2311,Accesorios,Electronicos,Microfono,4499.990000,5999.990000,33
+2312,Accesorios,Electronicos,Pedales de efectos,2299.990000,3399.990000,20

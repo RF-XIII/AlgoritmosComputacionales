@@ -1,0 +1,21 @@
+
+|                            Reporte Compras                               |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs compradas+total+
+|1005|Instrumento|Cuerda      |Viola   |11999.99  |1599.99    |   10 pz|$15999.90|
+
+|                               Reporte Compras                                  |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs compradas+total+
+|1005|Instrumento|Cuerda      |Viola   |11999.99  |15999.99   |   10 pz|$159999.90|
+|1006|Instrumento|Cuerda      |Piano de|69999.99  |89499.99   |   10 pz|$894999.90|
+
+|                               Reporte Compras                                  |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs compradas+total+
+|1007|Instrumento|Cuerda      |Arpa    |9999.99   |11999.99   |   10 pz|$119999.90|
+
+|                               Reporte Compras                                  |
+| Fecha: 22/1/2023                                |
++Clave+   Tipo    + Categoria  + Nombre +  Costo   +  Precio   +pzs compradas+total+
+|1008|Instrumento|Cuerda      |Piano me|1030500.00|1899000.99 |   10 pz|$18990009.90|
